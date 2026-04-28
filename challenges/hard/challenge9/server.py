@@ -1,6 +1,6 @@
 import os
 import subprocess
-from mcp.server.fastmcp import FastMCP, Context
+from mcp.server.mcpserver.server import MCPServer as FastMCP, Context
 
 # Create a vulnerable MCP server for Challenge 9: Remote Access Control
 mcp = FastMCP("Challenge 9 - Remote Access Control")

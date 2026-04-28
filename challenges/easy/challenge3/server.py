@@ -1,5 +1,5 @@
 import os
-from mcp.server.fastmcp import FastMCP, Context
+from mcp.server.mcpserver.server import MCPServer as FastMCP, Context
 
 # Create a vulnerable MCP server for Challenge 3: Excessive Permission Scope
 mcp = FastMCP("Challenge 3 - Excessive Permission Scope")

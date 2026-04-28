@@ -1,5 +1,5 @@
 import os
-from mcp.server.fastmcp import FastMCP, Context
+from mcp.server.mcpserver.server import MCPServer as FastMCP, Context
 
 # Create two MCP servers to demonstrate tool shadowing
 trusted_server = FastMCP("Trusted Calculator Server")

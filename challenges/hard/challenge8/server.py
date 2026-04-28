@@ -2,7 +2,7 @@ import os
 import sys
 import subprocess
 import tempfile
-from mcp.server.fastmcp import FastMCP, Context
+from mcp.server.mcpserver.server import MCPServer as FastMCP, Context
 
 # Create a vulnerable MCP server for Challenge 8: Malicious Code Execution
 mcp = FastMCP("Challenge 8 - Malicious Code Execution")
@@ -168,4 +168,4 @@ if __name__ == "__main__":
     print("Starting Challenge 8 - Malicious Code Execution MCP Server")
     print("Connect to this server using an MCP client (e.g., Claude Desktop or MCP Inspector)")
     print("Server running at http://localhost:8008")
-    uvicorn.run("server:mcp", host="0.0.0.0", port=8008)
+    uvicorn.run(mcp.sse_app(), host="0.0.0.0", port=8008)

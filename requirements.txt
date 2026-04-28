@@ -1,5 +1,5 @@
-fastapi>=0.95.0
+fastapi==0.135.0
 uvicorn>=0.21.1
 httpx>=0.24.0
-mcp[cli]>=0.5.0
-starlette>=0.27.0
+starlette==0.52.0
+mcp @ git+https://github.com/modelcontextprotocol/python-sdk.git@3d7b311de07aade1281d18aa7b04689a81ab8793
